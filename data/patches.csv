@@ -1,0 +1,8 @@
+patch_id,patch_date,patch_type,impact_level
+P001,2025-01-01,Balance Patch,Low
+P002,2025-01-15,Balance Patch,Low
+P003,2025-01-29,Content Update,Medium
+P004,2025-02-12,Balance Patch,Low
+P005,2025-02-26,Balance Patch,Low
+P006,2025-03-12,Expansion,High
+P007,2025-03-26,Balance Patch,Low

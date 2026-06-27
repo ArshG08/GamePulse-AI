@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+.next/
+
+# Logs
+*.log
+
+# Python virtual environments
+backend/venv/
+
+# Optional
+*.sqlite3

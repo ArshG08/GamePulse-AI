@@ -1,0 +1,6 @@
+segment_id,segment_name,player_count,avg_session_duration,avg_matches_per_session,total_sessions,avg_kills,avg_deaths,avg_assists,win_rate,avg_fps,avg_ping,avg_crashes,avg_friends_online,avg_party_matches,avg_guild_activity,skill_rating
+0,Casual Weekend Player,974,59.91,4.02,15.72,6.51,7.5,4.12,0.5,84.81,58.16,0.05,7.58,1.9,33.12,1388.79
+1,Competitive Regular,1970,120.02,8.0,60.38,11.5,5.5,7.01,0.5,83.76,57.78,0.05,11.35,2.82,47.11,1644.84
+2,Social Veteran,2060,90.0,5.0,53.28,8.5,6.5,9.01,0.5,84.85,58.56,0.05,28.57,5.68,85.37,1453.94
+3,At Risk Active,3461,45.0,3.01,32.25,7.5,5.5,4.12,0.5,82.42,58.47,0.05,4.74,1.02,23.61,1347.91
+4,Competitive Hardcore,1535,180.04,12.0,64.75,13.5,5.5,8.0,0.5,84.89,58.06,0.05,17.04,3.75,65.96,1757.81
