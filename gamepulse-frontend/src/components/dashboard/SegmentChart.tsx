@@ -1,83 +1,59 @@
 "use client";
 
-import {
-  PieChart,
-  Pie,
-  Tooltip,
-  ResponsiveContainer,
-  Cell
-} from "recharts";
+import { Cell, Legend, Pie, PieChart, ResponsiveContainer, Tooltip } from "recharts";
+import { Users } from "lucide-react";
+
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { withChartColors } from "@/lib/chartColors";
+import { ChartTooltipContent } from "@/components/dashboard/ChartTooltip";
 
 interface Props {
-
   data: {
     name: string;
     value: number;
   }[];
 }
 
-const COLORS = [
-  "#2563eb",
-  "#7c3aed",
-  "#059669",
-  "#dc2626",
-  "#f59e0b"
-];
-
-export default function SegmentChart({
-  data
-}: Props) {
+export default function SegmentChart({ data }: Props) {
+  const coloredData = withChartColors(data);
 
   return (
-
-    <div className="bg-white rounded-2xl shadow-md p-6 h-[400px]">
-
-      <h2 className="text-xl font-bold mb-4">
-
-        Segment Distribution
-
-      </h2>
-
-      <ResponsiveContainer
-        width="100%"
-        height="100%"
-      >
-
-        <PieChart>
-
-          <Pie
-            data={data}
-            dataKey="value"
-            nameKey="name"
-            outerRadius={120}
-          >
-
-            {
-              data.map(
-                (_, index) => (
-
-                  <Cell
-                    key={index}
-                    fill={
-                      COLORS[
-                        index %
-                        COLORS.length
-                      ]
-                    }
-                  />
-
-                )
-              )
-            }
-
-          </Pie>
-
-          <Tooltip />
-
-        </PieChart>
-
-      </ResponsiveContainer>
-
-    </div>
+    <Card className="bg-card/60 backdrop-blur-xl">
+      <CardHeader className="flex-row items-center justify-between">
+        <CardTitle className="flex items-center gap-2 text-base">
+          <Users className="size-4 text-primary" />
+          Segment Distribution
+        </CardTitle>
+      </CardHeader>
+      <CardContent className="h-[340px] px-2">
+        <ResponsiveContainer width="100%" height="100%">
+          <PieChart>
+            <Pie
+              data={coloredData}
+              dataKey="value"
+              nameKey="name"
+              innerRadius={70}
+              outerRadius={110}
+              paddingAngle={3}
+              cornerRadius={6}
+              animationDuration={700}
+              animationEasing="ease-out"
+            >
+              {coloredData.map((entry) => (
+                <Cell key={entry.name} fill={entry.fill} stroke="transparent" />
+              ))}
+            </Pie>
+            <Tooltip content={(props) => <ChartTooltipContent {...props} />} />
+            <Legend
+              verticalAlign="bottom"
+              height={36}
+              iconType="circle"
+              iconSize={8}
+              wrapperStyle={{ fontSize: 12, color: "var(--muted-foreground)" }}
+            />
+          </PieChart>
+        </ResponsiveContainer>
+      </CardContent>
+    </Card>
   );
 }

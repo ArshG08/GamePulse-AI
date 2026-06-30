@@ -1,5 +1,7 @@
+import type { Prediction } from "@/types/prediction";
+
 interface Props {
-  predictions: any[];
+  predictions: Prediction[];
 }
 import PriorityBadge
 from "@/components/ui/PriorityBadge";
