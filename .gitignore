@@ -41,8 +41,8 @@ uploads/
 # Generated datasets
 data/*.csv
 
-# Generated predictions
-predictions/
+# Generated prediction outputs
+/predictions/
 
 # Old frontend backup
 gamepulse-frontend_OLD/
