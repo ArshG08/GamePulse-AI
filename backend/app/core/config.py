@@ -1,9 +1,7 @@
 from pathlib import Path
 
-BASE_DIR = Path(
-    __file__
-).resolve().parent.parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
-MODEL_DIR = BASE_DIR.parent / "models"
+MODEL_DIR = BASE_DIR
 
-PREDICTION_DIR = BASE_DIR.parent / "predictions"
+PREDICTION_DIR = BASE_DIR / "predictions"
