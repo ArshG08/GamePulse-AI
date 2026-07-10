@@ -38,7 +38,10 @@ backend/venv/
 # Uploaded files (future ingestion engine)
 uploads/
 
-# Generated prediction outputs
+# Generated datasets
+data/*.csv
+
+# Generated predictions
 predictions/
 
 # Old frontend backup
