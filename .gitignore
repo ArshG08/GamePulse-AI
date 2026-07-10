@@ -27,3 +27,19 @@ backend/venv/
 
 # Optional
 *.sqlite3
+
+# Local environment files
+.env.local
+.env.*
+
+# SQLite
+*.db
+
+# Uploaded files (future ingestion engine)
+uploads/
+
+# Generated prediction outputs
+predictions/
+
+# Old frontend backup
+gamepulse-frontend_OLD/

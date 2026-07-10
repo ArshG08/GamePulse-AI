@@ -1,8 +1,10 @@
 "use client";
 
+import type { IntelligenceFormData } from "@/types/intelligence/form";
+
 interface Props {
-  formData: any;
-  setFormData: any;
+  formData: IntelligenceFormData;
+  setFormData: React.Dispatch<React.SetStateAction<IntelligenceFormData>>;
 }
 
 export default function IntelligenceForm({
